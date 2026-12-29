@@ -1,5 +1,5 @@
 ---
-name: ui-taste
+name: ui-refinement
 description: UI design judgement for React Native and Expo apps (typography, spacing, color, design systems). Use when building or reviewing screens or components. Not for web React, Swift or Kotlin.
 ---
 
