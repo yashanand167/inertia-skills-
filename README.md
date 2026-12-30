@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/yashanand167/inertia-skills-/pulls)
 
-Open-source agent skills for building [Inertia.js](https://inertiajs.com) apps that run natively on iOS and Android with [Inertia Native](https://github.com/inertia-native/inertia-native) and [Hotwire Native](https://native.hotwired.dev).
+Open-source agent skills for building [Native Mobile Apps] that run natively on iOS and Android
 
 These skills give AI coding agents — Claude Code, Codex, Cursor, OpenCode, and other Agent Skills-compatible tools — accurate, practical guidance for working with `inertia-native`, so they can set up native navigation, bridge components, and framework bindings without guessing.
 
