@@ -1,11 +1,11 @@
 ---
 name: unslop-ui
-description: UI design judgement for React Native and Expo apps, covering spacing and typography. Use when building, reviewing or refining screens or components, or when the user says the UI looks off, messy, inconsistent or AI-generated, or asks to polish a screen. Not for web React, Swift or Kotlin.
+description: UI design judgement for existing React Native and Expo codebases, covering spacing and typography. Use when reviewing or refining screens or components in an existing app, or when the user says its UI looks off, messy, inconsistent or AI-generated, or asks to polish a screen. Do not use for creating a new app or codebase from scratch. Not for web React, Swift or Kotlin.
 ---
 
 # unslop-ui
 
-Make screens look deliberate rather than generic. When working on an existing app, refine what is there. Do not redesign, add features or change behaviour unless asked.
+Make screens look deliberate rather than generic. This skill applies only to an existing app/codebase: inspect and build on its established UI, conventions and components. Do not use it to create a new app or codebase from scratch. If there is no existing app code to inspect, this skill does not apply. Do not redesign, add features or change behaviour unless asked.
 
 ## Project compatibility
 
@@ -24,7 +24,7 @@ Use React Native components and styles, not HTML elements, DOM APIs or web-only 
 ## Workflow
 
 1. **Inspect.** Find theme files, tokens and shared components. Read several screens to learn the current conventions.
-2. **Diagnose.** List the concrete problems, each with its file and why it hurts. When building something new, decide the hierarchy and grouping first.
+2. **Diagnose.** List the concrete problems, each with its file and why it hurts. For a new screen within the existing app, use its established conventions and decide the hierarchy and grouping first.
 3. **Change.** Make the smallest change that solves each problem. If the cause is in a shared component or token, fix it there and check where else it is used.
 4. **Verify.** Check long text, large system font size, a small screen, and each target platform. If you cannot run the app, say what is still untested.
 
